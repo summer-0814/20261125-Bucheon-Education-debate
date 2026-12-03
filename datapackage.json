@@ -1,0 +1,533 @@
+{
+  "name": "bucheon-education-forum-2026-roundtable",
+  "title": "2026 부천 교육 대토론회 라운드테이블 공공데이터",
+  "version": "1.0.0",
+  "created": "2026-11-30",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 부천교육대토론회 라운드테이블 토론 기록 전체(2026-11-25 20:38 기준)"
+    },
+    {
+      "title": "[자료집] 2026 부천교육대토론회(부천지속협 자료 2026-21)"
+    }
+  ],
+  "resources": [
+    {
+      "name": "r00",
+      "path": "data/00_데이터사전.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "파일",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "필드",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "자료형",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "설명",
+            "type": "string",
+            "description": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "r00m",
+      "path": "data/00_메타데이터.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "항목",
+            "type": "string",
+            "description": ""
+          },
+          {
+            "name": "내용",
+            "type": "string",
+            "description": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "r01",
+      "path": "data/01_라운드테이블_토론기록.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "연번",
+            "type": "integer",
+            "description": "행 일련번호"
+          },
+          {
+            "name": "행사명",
+            "type": "string",
+            "description": "행사 공식 명칭"
+          },
+          {
+            "name": "행사일자",
+            "type": "date",
+            "description": "YYYY-MM-DD"
+          },
+          {
+            "name": "행사장소",
+            "type": "string",
+            "description": "개최 장소"
+          },
+          {
+            "name": "테이블번호",
+            "type": "string",
+            "description": "원탁 번호. 9·10번은 통합 운영되어 \"9·10\"으로 1건 수록"
+          },
+          {
+            "name": "주제영역번호",
+            "type": "integer",
+            "description": "5개 주제영역 번호(1~5)"
+          },
+          {
+            "name": "주제영역명",
+            "type": "string",
+            "description": "존중과 신뢰 / 일상적 갈등 예방 / 갈등 이후 회복 지원 / 다양한 주체의 참여 / 지역 네트워크와 실행"
+          },
+          {
+            "name": "토론질문",
+            "type": "string",
+            "description": "원탁에 배정된 토론 질문(통합 테이블은 \" / \"로 병기)"
+          },
+          {
+            "name": "기록제출여부",
+            "type": "string",
+            "description": "Y=구글폼 기록 제출"
+          },
+          {
+            "name": "참여자구성_원문",
+            "type": "string",
+            "description": "퍼실리테이터가 적은 참여자 구성 원문(비식별 일반화 적용)"
+          },
+          {
+            "name": "참여자수_합계",
+            "type": "integer",
+            "description": "모든 구분에 인원이 적힌 경우에만 합산, 아니면 빈칸"
+          },
+          {
+            "name": "우선과제",
+            "type": "string",
+            "description": "원탁이 꼽은 우선 과제(원문)"
+          },
+          {
+            "name": "실천주체순위_원문",
+            "type": "string",
+            "description": "6개 실천주체 순위 원문(동순위 포함). 정규화본은 02 파일"
+          },
+          {
+            "name": "참여자의견",
+            "type": "string",
+            "description": "참여자 의견 기록 원문(오탈자 포함). 성인 실명은 성만, 미성년자는 학교·학년만 표기"
+          },
+          {
+            "name": "의견이갈린쟁점",
+            "type": "string",
+            "description": "의견이 갈린 쟁점(원문, 결측=빈칸)"
+          },
+          {
+            "name": "권리책임_대화행동원칙",
+            "type": "string",
+            "description": "권리와 책임에 관한 대화·행동 원칙(원문)"
+          },
+          {
+            "name": "기억에남는말",
+            "type": "string",
+            "description": "기억에 남는 말(원문, 비식별 적용)"
+          },
+          {
+            "name": "비고",
+            "type": "string",
+            "description": "주석(통합 운영, 구성 특성 등)"
+          },
+          {
+            "name": "기준일시",
+            "type": "datetime",
+            "description": "원천자료 기준 시점"
+          },
+          {
+            "name": "출처",
+            "type": "string",
+            "description": "원천자료명"
+          }
+        ]
+      }
+    },
+    {
+      "name": "r02",
+      "path": "data/02_실천주체_순위.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "테이블번호",
+            "type": "string",
+            "description": "원탁 번호"
+          },
+          {
+            "name": "주제영역번호",
+            "type": "integer",
+            "description": "주제영역 번호"
+          },
+          {
+            "name": "주제영역명",
+            "type": "string",
+            "description": "주제영역 명칭"
+          },
+          {
+            "name": "실천주체",
+            "type": "string",
+            "description": "청소년/교사/학부모/학교/마을·시민단체/부천시·교육지원청"
+          },
+          {
+            "name": "순위",
+            "type": "integer",
+            "description": "1=가장 먼저 실천해야 할 주체. 동순위 허용"
+          }
+        ]
+      }
+    },
+    {
+      "name": "r03",
+      "path": "data/03_참여자_구성.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "테이블번호",
+            "type": "string",
+            "description": "원탁 번호"
+          },
+          {
+            "name": "참여자구분_원문",
+            "type": "string",
+            "description": "원문 표기(비식별 일반화 적용)"
+          },
+          {
+            "name": "참여자구분_표준",
+            "type": "string",
+            "description": "8개 표준 구분(작성자 분류)"
+          },
+          {
+            "name": "인원수",
+            "type": "integer",
+            "description": "인원. 미기재는 빈칸"
+          },
+          {
+            "name": "비고",
+            "type": "string",
+            "description": "결측 사유 등"
+          }
+        ]
+      }
+    },
+    {
+      "name": "r04",
+      "path": "data/04_권리와책임_공동의약속.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "약속번호",
+            "type": "integer",
+            "description": "1~8"
+          },
+          {
+            "name": "약속내용",
+            "type": "string",
+            "description": "토론회에서 채택된 공동의 약속 문안"
+          },
+          {
+            "name": "행사명",
+            "type": "string",
+            "description": "행사명"
+          },
+          {
+            "name": "채택일자",
+            "type": "date",
+            "description": "YYYY-MM-DD"
+          },
+          {
+            "name": "출처",
+            "type": "string",
+            "description": "원천자료명"
+          }
+        ]
+      }
+    },
+    {
+      "name": "r05",
+      "path": "data/05_발제_목록(자료집).csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "발제번호",
+            "type": "integer",
+            "description": "자료집 수록 순서"
+          },
+          {
+            "name": "발제제목",
+            "type": "string",
+            "description": "발제 제목"
+          },
+          {
+            "name": "발제자",
+            "type": "string",
+            "description": "성인은 성만 표기(예: 이**), 미성년자는 빈칸(소속만 표기)"
+          },
+          {
+            "name": "발제자_소속·구분",
+            "type": "string",
+            "description": "일반화한 소속·구분"
+          },
+          {
+            "name": "자료집쪽수",
+            "type": "integer",
+            "description": "자료집 시작 쪽"
+          },
+          {
+            "name": "출처",
+            "type": "string",
+            "description": "자료집명"
+          }
+        ]
+      }
+    },
+    {
+      "name": "r06",
+      "path": "data/06_주제코딩(해석).csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "주제코드",
+            "type": "string",
+            "description": "T01~T12"
+          },
+          {
+            "name": "주제명",
+            "type": "string",
+            "description": "작성자가 정의한 정책 주제"
+          },
+          {
+            "name": "테이블_1",
+            "type": "integer",
+            "description": "1=해당 원탁 기록에서 주제가 언급됨(작성자 판단), 0=언급 없음"
+          },
+          {
+            "name": "테이블_2",
+            "type": "integer",
+            "description": "1=해당 원탁 기록에서 주제가 언급됨(작성자 판단), 0=언급 없음"
+          },
+          {
+            "name": "테이블_3",
+            "type": "integer",
+            "description": "1=해당 원탁 기록에서 주제가 언급됨(작성자 판단), 0=언급 없음"
+          },
+          {
+            "name": "테이블_4",
+            "type": "integer",
+            "description": "1=해당 원탁 기록에서 주제가 언급됨(작성자 판단), 0=언급 없음"
+          },
+          {
+            "name": "테이블_5",
+            "type": "integer",
+            "description": "1=해당 원탁 기록에서 주제가 언급됨(작성자 판단), 0=언급 없음"
+          },
+          {
+            "name": "테이블_6",
+            "type": "integer",
+            "description": "1=해당 원탁 기록에서 주제가 언급됨(작성자 판단), 0=언급 없음"
+          },
+          {
+            "name": "테이블_7",
+            "type": "integer",
+            "description": "1=해당 원탁 기록에서 주제가 언급됨(작성자 판단), 0=언급 없음"
+          },
+          {
+            "name": "테이블_8",
+            "type": "integer",
+            "description": "1=해당 원탁 기록에서 주제가 언급됨(작성자 판단), 0=언급 없음"
+          },
+          {
+            "name": "테이블_9·10",
+            "type": "integer",
+            "description": "1=해당 원탁 기록에서 주제가 언급됨(작성자 판단), 0=언급 없음"
+          },
+          {
+            "name": "언급테이블수",
+            "type": "integer",
+            "description": "주제를 언급한 원탁 수"
+          },
+          {
+            "name": "기록테이블수",
+            "type": "integer",
+            "description": "코딩 대상 원탁 수(9)"
+          },
+          {
+            "name": "코딩주체",
+            "type": "string",
+            "description": "해석 데이터임을 표시"
+          }
+        ]
+      }
+    },
+    {
+      "name": "r07",
+      "path": "data/07_실천주체_순위_요약.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "실천주체",
+            "type": "string",
+            "description": "6개 주체"
+          },
+          {
+            "name": "응답테이블수",
+            "type": "integer",
+            "description": "순위를 매긴 원탁 수"
+          },
+          {
+            "name": "평균순위",
+            "type": "number",
+            "description": "낮을수록 우선(동순위는 원문값 사용)"
+          },
+          {
+            "name": "중앙값순위",
+            "type": "number",
+            "description": "순위 중앙값"
+          },
+          {
+            "name": "일위지목테이블수",
+            "type": "integer",
+            "description": "1위(공동 포함)로 꼽은 원탁 수"
+          },
+          {
+            "name": "상위3위내테이블수",
+            "type": "integer",
+            "description": "3위 이내로 꼽은 원탁 수"
+          }
+        ]
+      }
+    },
+    {
+      "name": "r08",
+      "path": "data/08_주장_근거_매핑.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "주장코드",
+            "type": "string",
+            "description": "C1~C6"
+          },
+          {
+            "name": "주장",
+            "type": "string",
+            "description": "정책 제안을 위한 논증 단계"
+          },
+          {
+            "name": "근거_토론기록",
+            "type": "string",
+            "description": "근거가 되는 원탁 번호"
+          },
+          {
+            "name": "근거_공동약속",
+            "type": "string",
+            "description": "관련 공동약속 번호"
+          },
+          {
+            "name": "근거_주제코드",
+            "type": "string",
+            "description": "06 파일의 주제코드"
+          },
+          {
+            "name": "연계_SDG",
+            "type": "string",
+            "description": "관련 SDG 세부목표"
+          },
+          {
+            "name": "근거강도",
+            "type": "string",
+            "description": "작성자 판단: 강/중/약"
+          },
+          {
+            "name": "보강필요_근거",
+            "type": "string",
+            "description": "이 데이터로 입증되지 않아 외부 자료로 보강해야 할 내용"
+          },
+          {
+            "name": "보강자료_후보",
+            "type": "string",
+            "description": "보강에 쓸 수 있는 공개자료 후보(확인 전)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "r09",
+      "path": "data/09_비식별처리_기록.csv",
+      "format": "csv",
+      "encoding": "utf-8-sig",
+      "schema": {
+        "fields": [
+          {
+            "name": "위치",
+            "type": "string",
+            "description": "파일/테이블/필드"
+          },
+          {
+            "name": "유형",
+            "type": "string",
+            "description": "식별 위험 유형(원래 값은 기록하지 않음)"
+          },
+          {
+            "name": "처리후표기",
+            "type": "string",
+            "description": "공개본 표기"
+          },
+          {
+            "name": "처리방식",
+            "type": "string",
+            "description": "삭제/대체/일반화"
+          }
+        ]
+      }
+    }
+  ]
+}
