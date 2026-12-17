@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>주소가 바뀌었습니다</title>
+<script>
+var name = "20261125-Bucheon-Education-debate";
+var rest = location.pathname.replace(new RegExp("^/" + name, "i"), "");
+location.replace("https://bucheon-sdgs-data.github.io/" + name + (rest || "/") + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>주소가 바뀌었습니다. <a href="https://bucheon-sdgs-data.github.io/20261125-Bucheon-Education-debate/">새 주소로 가기</a></p>
+</body>
+</html>
